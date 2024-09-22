@@ -285,11 +285,3 @@ class config:
             self.control_port = config['control']['port']
             self.dataPort = config['peer']['port']
 ```
-
-# Running the Server
-To run the server, execute the following command:
-```bash
-python server.py
-```
-
-The server will start and listen on the port specified in [`config.yaml`](https://github.com/02loveslollipop/PrimitivePeer2PeerProtocol/blob/main/Server/config.py).
