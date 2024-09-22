@@ -1,9 +1,7 @@
-# Peer Functionality Documentation
-
-## Overview
+# Overview
 The peer functionality in this P2P system includes the ability to connect to a server, list files, retrieve files, and manage peer connections. The main components are [`PeerClient`](https://github.com/02loveslollipop/PrimitivePeer2PeerProtocol/blob/main/Peer/peerClient.py), and various utility functions.
 
-## Configuration
+# Configuration
 The peer configuration is stored in [`config.yaml`](https://github.com/02loveslollipop/PrimitivePeer2PeerProtocol/blob/main/Peer/config.yaml):
 ```yaml
 ip: 107.23.96.211
@@ -19,12 +17,12 @@ auth:
 : "secret" # Token to authenticate
 ```
 
-## Classes
+# Classes
 
-### PeerClient
+## PeerClient
 Handles the client-side operations of a peer.
 
-#### Methods
+### Methods
 
 - **`__init__(self, config: config) -> None`**
   - Initializes the client with the given configuration.
@@ -59,10 +57,10 @@ Handles the client-side operations of a peer.
     - filename: Name of the file to retrieve.
   - **Returns:** File content as bytes.
 
-### PeerServer
+## PeerServer
 Handles the server-side operations of a peer.
 
-#### Methods
+### Methods
 
 - **`__init__(self, path: str, peer_config: config) -> None`**
   - Initializes the server with the given path and configuration.
@@ -84,9 +82,9 @@ Handles the server-side operations of a peer.
   - **Arguments:** None
   - **Returns:** None
 
-## Utility Functions
+# Utility Functions
 
-### Console Functions
+## Console Functions
 
 - **`clear(stringBuffer: StringBuffer) -> None`**
   - Clears the string buffer and initializes it.
@@ -100,7 +98,7 @@ Handles the server-side operations of a peer.
     - stringBuffer: The buffer to append input to.
   - **Returns:** User input as a string.
 
-### Command Functions
+## Command Functions
 
 - **`connect(stringBuffer: StringBuffer, peerClient: PeerClient, host: str = None, port: int = None, token: str = None) -> None`**
   - Connects to the server with optional host, port, and token.
@@ -149,7 +147,7 @@ Handles the server-side operations of a peer.
     - stringBuffer: The buffer to append messages to.
   - **Returns:** None
 
-## Running the Peer
+# Running the Peer
 To run the peer, execute the following command:
 ```bash
 python3 service.py
