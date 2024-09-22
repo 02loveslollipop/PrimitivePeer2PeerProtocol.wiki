@@ -1,5 +1,5 @@
 # Overview
-The peer functionality in this P2P system includes the ability to connect to a server, list files, retrieve files, and manage peer connections. The main components are [`PeerClient`](https://github.com/02loveslollipop/PrimitivePeer2PeerProtocol/blob/main/Peer/peerClient.py), and various utility functions.
+The peer functionality in this P2P system includes the ability to connect to a server, list files, retrieve files, and manage peer connections. The main components are [`PeerClient`](https://github.com/02loveslollipop/PrimitivePeer2PeerProtocol/blob/main/Peer/peerClient.py), [`PeerServer`](https://github.com/02loveslollipop/PrimitivePeer2PeerProtocol/blob/main/Peer/peerServeer.py) and various utility functions.
 
 # Configuration
 The peer configuration is stored in [`config.yaml`](https://github.com/02loveslollipop/PrimitivePeer2PeerProtocol/blob/main/Peer/config.yaml):
