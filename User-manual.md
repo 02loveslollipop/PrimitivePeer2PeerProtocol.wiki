@@ -1,12 +1,10 @@
-# P2P File Sharing System User Manual
-
-## Table of Contents
+# Table of Contents
 1. [Editing Configuration Files](#editing-configuration-files)
 2. [Setting Up the Server](#setting-up-the-server)
 3. [Setting Up Peer Servers](#setting-up-peer-servers)
 4. [Using the Peer Client](#using-the-peer-client)
 
-## Editing Configuration Files
+# Editing Configuration Files
 
 ### Server Configuration
 The server configuration is stored in `config.yaml`. Open the file and edit the following fields as needed:
@@ -23,7 +21,7 @@ auth:
   token: "secret" # Token to authenticate
 ```
 
-### Peer Configuration
+## Peer Configuration
 The peer configuration is also stored in `config.yaml`. Open the file and edit the following fields as needed:
 ```yaml
 ip: 107.23.96.211
@@ -35,7 +33,7 @@ auth:
   token: "secret" # Token to authenticate
 ```
 
-## Setting Up the Server
+# Setting Up the Server
 
 1. **Install Dependencies**: Ensure you have Python 3 installed. Install required packages using:
    ```bash
@@ -47,7 +45,7 @@ auth:
    python3 server.py
    ```
 
-## Setting Up Peer Servers
+# Setting Up Peer Servers
 
 1. **Install Dependencies**: Ensure you have Python 3 installed. Install required packages using:
    ```bash
@@ -59,7 +57,7 @@ auth:
    python3 peer.py --server
    ```
 
-## Using the Peer Client
+# Using the Peer Client
 
 1. **Install Dependencies**: Ensure you have Python 3 installed. Install required packages using:
    ```bash
@@ -102,7 +100,7 @@ auth:
      exit
      ```
 
-### Example Usage
+## Example Usage
 1. **Connect to Server**:
    ```bash
    connect -h 127.0.0.1 -p 8000 -t secret
