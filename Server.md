@@ -1,9 +1,7 @@
-# P2P Server Documentation
-
-## Overview
+# Overview
 This P2P server allows peers to register, unregister, and manage files. It uses Flask for the web server and supports various endpoints for peer and file management.
 
-## Configuration
+# Configuration
 The server configuration is stored in [`config.yaml`](https://github.com/02loveslollipop/PrimitivePeer2PeerProtocol/blob/main/Server/config.yaml):
 ```yaml
 port: 8000 # Port to listen for incoming control messages
@@ -17,7 +15,7 @@ auth:
 secret" # Token to authenticate
 ```
 
-## Endpoints
+# Endpoints
 
 ### Register a Peer
 **URL:** `/register`  
@@ -54,7 +52,7 @@ secret" # Token to authenticate
   }
   ```
 
-### Unregister a Peer
+## Unregister a Peer
 **URL:** `/unregister`  
 **Method:** [`POST`](https://github.com/02loveslollipop/PrimitivePeer2PeerProtocol/blob/main/Server/server.py#L69)  
 **Description:** Unregisters a peer and removes all associated files.
@@ -86,7 +84,7 @@ secret" # Token to authenticate
   }
   ```
 
-### Add a File
+## Add a File
 **URL:** `/add_file`  
 **Method:** [`POST`](https://github.com/02loveslollipop/PrimitivePeer2PeerProtocol/blob/main/Server/server.py#L107)  
 **Description:** Adds a file to the server.
@@ -119,7 +117,7 @@ secret" # Token to authenticate
   }
   ```
 
-### Get Files
+## Get Files
 **URL:** `/get_files`  
 **Method:** [`GET`](https://github.com/02loveslollipop/PrimitivePeer2PeerProtocol/blob/main/Server/server.py#L150)  
 **Description:** Retrieves a list of files available on the server.
@@ -151,7 +149,7 @@ secret" # Token to authenticate
   }
   ```
 
-### Get a File
+## Get a File
 **URL:** `/get_file`  
 **Method:** [`GET`](https://github.com/02loveslollipop/PrimitivePeer2PeerProtocol/blob/main/Server/server.py#L188)  
 **Description:** Retrieves the address of a file from the server.
@@ -190,9 +188,9 @@ secret" # Token to authenticate
   }
   ```
 
-## Classes
+# Classes
 
-### File
+## File
 Represents a file in the system.
 ```python
 class File:
@@ -204,7 +202,7 @@ class File:
         return self.filename
 ```
 
-### Peer
+## Peer
 Represents a peer in the system.
 ```python
 class Peer:
@@ -218,7 +216,7 @@ class Peer:
         return iter(self.fileList)
 ```
 
-### PeerHandler
+## PeerHandler
 Handles peer and file management.
 ```python
 class PeerHandler:
@@ -274,7 +272,7 @@ class PeerHandler:
         return False
 ```
 
-### Config
+## Config
 Loads configuration from [`config.yaml`](https://github.com/02loveslollipop/PrimitivePeer2PeerProtocol/blob/main/Server/config.py).
 ```python
 import yaml
@@ -288,7 +286,7 @@ class config:
             self.dataPort = config['peer']['port']
 ```
 
-## Running the Server
+# Running the Server
 To run the server, execute the following command:
 ```bash
 python server.py
